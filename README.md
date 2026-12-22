@@ -6,6 +6,27 @@ O Banco de Dados Territoriais de Fundão reúne dados e informações histórica
 
 O repositório foi desenvolvido a partir de uma pesquisa de mestrado realizada na Universidade Federal do Espírito Santo (UFES), voltada à compreensão das transformações territoriais do município de Fundão.
 
+## Origem e vinculação acadêmica
+
+O Banco de Dados Territoriais de Fundão foi desenvolvido no âmbito da seguinte pesquisa de mestrado:
+
+**Título da dissertação:**  
+A transformação territorial de Fundão (ES) no contexto da Região Metropolitana da Grande Vitória: trajetória histórica e condicionantes socioeconômicos e ambientais (1991–2022).
+
+**Autor:** Leonardo Lã Ferrari
+
+**Orientadora:** Prof.ª Dr.ª Eneida Maria Souza Mendonça
+
+**Instituição:** Universidade Federal do Espírito Santo (UFES)
+
+**Programa:** Programa de Pós-Graduação em Arquitetura e Urbanismo (PPGAU)
+
+**Área de concentração:** Cidade e Impactos no Território
+
+**Linha de pesquisa:** Processos Urbanos e Políticas Físico-Territoriais
+
+A disponibilização pública deste acervo constitui uma contribuição complementar à dissertação, voltada à democratização do acesso à informação e ao incentivo à produção de novos estudos sobre o município de Fundão (ES).
+
 ## Objetivos
 
 - Ampliar o acesso às informações sobre o município de Fundão;
