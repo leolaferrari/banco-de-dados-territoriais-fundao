@@ -18,6 +18,23 @@ O repositório foi desenvolvido a partir de uma pesquisa de mestrado realizada n
 
 Pesquisadores, estudantes, professores, gestores públicos, profissionais e demais interessados em conhecer e estudar o município de Fundão.
 
+## Organização do banco de dados
+
+O banco de dados está organizado em dez seções temáticas, conforme a natureza das informações e dos materiais disponibilizados.
+
+| Seção | Descrição |
+|---|---|
+| [01 – Formação histórica e territorial](./01-formacao-historica-territorial) | Documentos históricos, legislação e formação territorial. |
+| [02 – Demografia](./02-demografia) | População e dinâmica demográfica. |
+| [03 – Dados socioeconômicos](./03-dados-socioeconomicos) | Indicadores econômicos e mercado de trabalho. |
+| [04 – Inserção metropolitana](./04-insercao-metropolitana) | Migração, mobilidade pendular e relações metropolitanas. |
+| [05 – Uso e cobertura da terra](./05-uso-cobertura-da-terra) | Séries históricas, expansão urbana e matrizes de transição. |
+| [06 – Condicionantes ambientais](./06-condicionantes-ambientais) | APPs, declividade e suscetibilidade à inundação. |
+| [07 – Bases geoespaciais](./07-bases-geoespaciais) | Bases cartográficas vetoriais e matriciais. |
+| [08 – Acervo de imagens e fotografias](./08-acervo-de-imagens) | Registros históricos, imagens aéreas e fotografias de campo. |
+| [09 – Produtos cartográficos](./09-produtos-cartograficos) | Mapas temáticos e demais produtos cartográficos. |
+| [10 – Documentação e metadados](./10-documentacao-metadados) | Fontes, procedimentos metodológicos e informações técnicas. |
+
 ## Utilização dos dados
 
 Os materiais disponibilizados deverão ser utilizados respeitando suas respectivas fontes, autorias e condições de licenciamento.
